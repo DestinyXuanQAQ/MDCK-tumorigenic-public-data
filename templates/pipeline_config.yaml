@@ -1,0 +1,55 @@
+# Reusable MDCK Tumorigenicity scRNA-seq Pipeline Configuration
+# Tailored for: Parental (n=1) + Weak/Medium/Strong (n=3 parallel freeze-thaw vials/group)
+
+resources:
+  canine_annotation_tsv: "resources/canine_gene_annotation.tsv"
+  human_surfaceome_tsv: "resources/human_surfaceome.tsv"
+  curated_gene_sets_json: "resources/curated_gene_sets.json"
+  pilot_consensus_csv: "results/tables/cross_cohort_consensus_genes.csv"
+  freeze_thaw_blacklist_csv: "results/tables/freeze_thaw_sensitive_blacklist.csv"
+
+qc:
+  min_genes_per_cell: 500
+  min_counts_per_cell: 1000
+  max_mt_pct: 20.0
+  min_cells_per_gene: 10
+  mad_nmads: 5.0
+  run_scrublet: true
+  expected_doublet_rate: 0.06
+
+cell_cycle:
+  # Dual-track strategy:
+  # Track A: unregressed (quantifies S/G2M proliferation shifts across groups)
+  # Track B: S-G2M difference regressed + G1-only stratified analysis (cycle-independent markers)
+  run_dual_track: true
+  g1_phase_label: "G1"
+
+layer1_pseudobulk_monotonic:
+  min_pseudobulk_counts: 20
+  min_samples_expressed: 6
+  fdr_threshold: 0.05
+  min_abs_log2fc_per_tier: 0.45
+  min_abs_spearman_rho: 0.80
+  max_within_group_cv: 0.35
+  require_strict_monotonic_means: true
+  require_non_overlapping_strong_vs_weak: true
+
+layer2_parental_trace:
+  parental_group_name: "Parental"
+  bimodality_dip_p_threshold: 0.05
+  tail_quantile_high: 0.95
+  tail_quantile_low: 0.05
+  knn_neighbors: 15
+
+rare_subpopulations:
+  score_tail_quantile: 0.97
+  score_low_tail_quantile: 0.03
+  gini_top_n_genes: 150
+  isolation_forest_contamination: 0.03
+  leiden_resolutions: [0.4, 0.8, 1.5, 2.5]
+  microcluster_max_fraction: 0.05
+  microcluster_min_cells: 15
+  run_infercnv: true
+  infercnv_window_size: 100
+
+random_seed: 42

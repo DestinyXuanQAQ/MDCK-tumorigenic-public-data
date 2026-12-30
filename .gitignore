@@ -1,0 +1,13 @@
+# Large public raw data & intermediate objects (reproducible via scripts/00, 01, 03)
+data/raw/
+data/processed/
+resources/cache/
+
+# Python / OS / Editor caches
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+*.part
+*.tmp

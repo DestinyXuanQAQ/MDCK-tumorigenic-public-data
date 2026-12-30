@@ -1,0 +1,19 @@
+rare_prevalence_pct,min_rare_cells_required,analysis_capability,power,post_qc_cells_needed,target_captured_cells_1sample_80pctQC,target_captured_cells_per_vial_3vials_pooled,recommended_reads_per_cell,est_Gb_per_sample_PE150
+0.1,10,Detection_Only (presence/absence),0.95,15702,19628,6543,50000,294.4
+0.1,20,Reliable_MicroCluster_&_MarkerCalling,0.95,27875,34844,11615,50000,522.7
+0.1,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,62165,77707,25903,50000,1165.6
+0.25,10,Detection_Only (presence/absence),0.95,6279,7849,2617,50000,117.7
+0.25,20,Reliable_MicroCluster_&_MarkerCalling,0.95,11148,13935,4645,50000,209.0
+0.25,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,24862,31078,10360,50000,466.2
+0.5,10,Detection_Only (presence/absence),0.95,3138,3923,1308,50000,58.8
+0.5,20,Reliable_MicroCluster_&_MarkerCalling,0.95,5572,6965,2322,50000,104.5
+0.5,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,12428,15535,5179,50000,233.0
+1.0,10,Detection_Only (presence/absence),0.95,1568,1960,654,40000,23.5
+1.0,20,Reliable_MicroCluster_&_MarkerCalling,0.95,2784,3480,1160,40000,41.8
+1.0,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,6211,7764,2588,40000,93.2
+2.0,10,Detection_Only (presence/absence),0.95,782,978,326,40000,11.7
+2.0,20,Reliable_MicroCluster_&_MarkerCalling,0.95,1390,1738,580,40000,20.9
+2.0,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,3102,3878,1293,40000,46.5
+5.0,10,Detection_Only (presence/absence),0.95,311,389,130,40000,4.7
+5.0,20,Reliable_MicroCluster_&_MarkerCalling,0.95,554,693,231,40000,8.3
+5.0,50,HighPower_DE_&_CNV_Subclone_Confirmation,0.95,1237,1547,516,40000,18.6

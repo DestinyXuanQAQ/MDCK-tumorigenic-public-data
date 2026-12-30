@@ -1,0 +1,11 @@
+sample_id,group,tumorigenicity_rank,replicate_vial,passage,input_format,input_path
+Parental_01,Parental,NA,vial_1,P12,10x_mtx,/path/to/cellranger/Parental_01/filtered_feature_bc_matrix
+Weak_R1,Weak,0,vial_1,P15,10x_mtx,/path/to/cellranger/Weak_R1/filtered_feature_bc_matrix
+Weak_R2,Weak,0,vial_2,P15,10x_mtx,/path/to/cellranger/Weak_R2/filtered_feature_bc_matrix
+Weak_R3,Weak,0,vial_3,P15,10x_mtx,/path/to/cellranger/Weak_R3/filtered_feature_bc_matrix
+Medium_R1,Medium,1,vial_1,P15,10x_mtx,/path/to/cellranger/Medium_R1/filtered_feature_bc_matrix
+Medium_R2,Medium,1,vial_2,P15,10x_mtx,/path/to/cellranger/Medium_R2/filtered_feature_bc_matrix
+Medium_R3,Medium,1,vial_3,P15,10x_mtx,/path/to/cellranger/Medium_R3/filtered_feature_bc_matrix
+Strong_R1,Strong,2,vial_1,P15,10x_mtx,/path/to/cellranger/Strong_R1/filtered_feature_bc_matrix
+Strong_R2,Strong,2,vial_2,P15,10x_mtx,/path/to/cellranger/Strong_R2/filtered_feature_bc_matrix
+Strong_R3,Strong,2,vial_3,P15,10x_mtx,/path/to/cellranger/Strong_R3/filtered_feature_bc_matrix
